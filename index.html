@@ -1,209 +1,233 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Centro Profesional Caracas | Salud Mental y Legal</title>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-    
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="stylesheet" href="./styles.css" />
-</head>
-<body>
-    
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span class="material-symbols-outlined icon-primary">clinical_notes</span>
-                <span class="logo-text">Centro Profesional</span>
-            </div>
-            <div class="nav-links">
-                <a href="#servicios">Servicios</a>
-                <a href="#modalidad">Quiénes Somos</a>
-                <a href="#ubicacion">Ubicación</a>
-                <button class="btn btn-secondary btn-sm">Agendar Cita</button>
-            </div>
-            <button class="menu-toggle" id="menu-toggle">
-                <span class="material-symbols-outlined">menu</span>
-            </button>
-        </div>
-    </nav>
+        <!-- SEO Básico -->
+        <title>Centro Profesional Caracas | Salud Mental, Psiquiatría y Asesoría Legal</title>
+        <meta name="description" content="Centro integral en Caracas especializado en terapia ocupacional, psiquiatría y asesoría legal de familia. Atención confidencial presencial y online." />
+        <meta name="keywords" content="psiquiatra caracas, terapia ocupacional caracas, abogado de familia caracas, asesoria legal, salud mental caracas" />
+        <link rel="canonical" href="https://tuweb.com/" />
 
-    <header class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="badge">
-                    <span class="material-symbols-outlined">verified</span>
-                    <span>Excelencia en Caracas</span>
-                </div>
-                <h1 class="hero-title">Atención psicológica, psiquiátrica y legal para tu familia en Caracas</h1>
-                <p class="hero-desc">Unimos bienestar emocional y seguridad jurídica bajo un mismo techo, ofreciendo un enfoque humano y profesional para los retos de tu vida familiar.</p>
-                <div class="hero-actions">
-                    <button class="btn btn-secondary">Agendar cita ahora</button>
-                    <button class="btn btn-outline">Ver Servicios</button>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="visual-bg-blur"></div>
-                <div class="visual-img-container">
-                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeAQeqnBF0R21Tk_G1rKxAt-LzBi8K1Tn5EfeJV7QwUWtNiG2lh0sQ2EgnMPNHVyhRgaWq9kLgkPbcMQ5suqb-nMxs60JmppoRBAmUZObCohUxmgjQv8zDFaloMXifqeOp97UyivMe7MJZbEjAxErFkMLzNy-iK8ZwsNImnqYq3ZPVblDrLVlIIug7OI3g60HAT1dzreAf3TMZy0g_kvs1n3utb_zD9lysvcg9fdKhjZvJ-m_OWsbeHdJmq7pmmkHWzauQe8fN6IM" alt="Ilustración abstracta médica y legal" />
-                </div>
-                <div class="floating-card">
-                    <div class="floating-card-content">
-                        <div class="icon-badge">
-                            <span class="material-symbols-outlined">health_and_safety</span>
-                        </div>
-                        <div>
-                            <p class="card-tag">Confidencialidad</p>
-                            <p class="card-subtag">Protocolo de seguridad total</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Centro Profesional Caracas | Salud Mental y Legal" />
+        <meta property="og:description" content="Unimos bienestar emocional y seguridad jurídica bajo un mismo techo. Terapia ocupacional, psiquiatría y derecho familiar en Caracas." />
+        <meta property="og:url" content="https://tuweb.com/" />
+        <meta property="og:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuAeAQeqnBF0R21Tk_G1rKxAt-LzBi8K1Tn5EfeJV7QwUWtNiG2lh0sQ2EgnMPNHVyhRgaWq9kLgkPbcMQ5suqb-nMxs60JmppoRBAmUZObCohUxmgjQv8zDFaloMXifqeOp97UyivMe7MJZbEjAxErFkMLzNy-iK8ZwsNImnqYq3ZPVblDrLVlIIug7OI3g60HAT1dzreAf3TMZy0g_kvs1n3utb_zD9lysvcg9fdKhjZvJ-m_OWsbeHdJmq7pmmkHWzauQe8fN6IM" />
 
-    <section class="aliados">
-        <div class="container">
-            <p class="section-tag">Instituciones Aliadas</p>
-            <div class="aliados-grid">
-                <div class="aliado-item">Gremio Médico</div>
-                <div class="aliado-item">Federación Legal</div>
-                <div class="aliado-item">Consultorías CCS</div>
-            </div>
-        </div>
-    </section>
+        <!-- Twitter Cards -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Centro Profesional Caracas | Salud Mental y Legal" />
+        <meta name="twitter:description" content="Atención médica y legal multidisciplinaria para tu familia en Caracas." />
 
-    <section class="services" id="servicios">
-        <div class="container">
-            <div class="section-header">
-                <h2>Especialidades Integrales</h2>
-                <p>Contamos con un equipo multidisciplinario listo para brindarte el apoyo que necesitas en las áreas más sensibles del bienestar humano.</p>
-            </div>
-            <div class="services-grid">
-                <div class="card">
-                    <div class="card-icon-container">
-                        <span class="material-symbols-outlined">accessibility_new</span>
-                    </div>
-                    <h3>Terapia Ocupacional</h3>
-                    <p>Potenciamos la autonomía y el desarrollo funcional en niños y adultos a través de intervenciones personalizadas.</p>
-                    <ul class="card-list">
-                        <li><span class="material-symbols-outlined check-icon">check_circle</span> Estimulación sensorial</li>
-                        <li><span class="material-symbols-outlined check-icon">check_circle</span> Psicomotricidad</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <div class="card-icon-container">
-                        <span class="material-symbols-outlined">psychology</span>
-                    </div>
-                    <h3>Psiquiatría</h3>
-                    <p>Diagnóstico y tratamiento médico especializado para trastornos emocionales y del comportamiento.</p>
-                    <ul class="card-list">
-                        <li><span class="material-symbols-outlined check-icon">check_circle</span> Manejo farmacológico</li>
-                        <li><span class="material-symbols-outlined check-icon">check_circle</span> Salud mental preventiva</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <div class="card-icon-container">
-                        <span class="material-symbols-outlined">gavel</span>
-                    </div>
-                    <h3>Asesoría Legal</h3>
-                    <p>Especialistas en derecho de familia, sucesiones y protección legal integral con absoluta discreción.</p>
-                    <ul class="card-list">
-                        <li><span class="material-symbols-outlined check-icon">check_circle</span> Divorcios y Custodias</li>
-                        <li><span class="material-symbols-outlined check-icon">check_circle</span> Redacción de contratos</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Estilos locales principales -->
+        <link rel="stylesheet" href="./styles.css" />
 
-    <section class="modalidad" id="modalidad">
-        <div class="container md-center">
-            <h2>Atención a tu medida</h2>
-            <p class="section-subheader">Selecciona la modalidad que mejor se adapte a tu estilo de vida.</p>
-            
-            <div class="tabs-container">
-                <button class="tab-btn active" id="btn-presencial">PRESENCIAL</button>
-                <button class="tab-btn" id="btn-online">ONLINE</button>
-            </div>
+        <!-- Estilos mínimos de reserva (Evita que las secciones colapsen en 0px antes de cargar su CSS) -->
+        <style>
+            section[data-css] {
+                min-height: 400px; /* Le da presencia física en el DOM para que el scroll lo detecte */
+                contain-intrinsic-size: auto 400px;
+                content-visibility: auto; /* Optimiza el renderizado nativo */
+            }
+        </style>
 
-            <div class="modalidad-content" id="modalidad-content">
-                <div class="modalidad-text">
-                    <h4 id="mod-title">Sesiones en Caracas</h4>
-                    <p id="mod-desc">Contamos con consultorios privados diseñados para garantizar la comodidad, el silencio y la seguridad necesaria para procesos profundos.</p>
-                    <div class="modalidad-features">
-                        <div class="feature-item">
-                            <span class="material-symbols-outlined">meeting_room</span>
-                            <span>Privacidad absoluta</span>
-                        </div>
-                        <div class="feature-item">
-                            <span class="material-symbols-outlined">groups</span>
-                            <span>Terapia de grupo o individual</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="modalidad-visual">
-                    <img id="mod-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoNH_3w3LzhQbova-epuCPtdXqH-FvPPIvBnglIk1C-SpP9WnIvvwnV_UHcHZLIxpzqs9JsEP8KXWiAbfB3yxl4Tu8jM4mBecQL1gczPhblDSis8q00Va4dJRGmYtBExH3A0kYhu6tk5pgs8s0rXhBSFn2jqrPryoYbH3gfA73RfNai1voqkMvgKnaLEeErwrKc2LkosMAkjOG31Z7u7MZlJm-brOt-07m1KaIcqu5DqJkT_ZvLcyUPFHdCzXk-9Ckk7ZxwrL8GNg" alt="Consultorio privado profesional" />
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Marcado de Datos Estructurados JSON-LD -->
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "MedicalBusiness",
+          "name": "Centro Profesional Caracas",
+          "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAeAQeqnBF0R21Tk_G1rKxAt-LzBi8K1Tn5EfeJV7QwUWtNiG2lh0sQ2EgnMPNHVyhRgaWq9kLgkPbcMQ5suqb-nMxs60JmppoRBAmUZObCohUxmgjQv8zDFaloMXifqeOp97UyivMe7MJZbEjAxErFkMLzNy-iK8ZwsNImnqYq3ZPVblDrLVlIIug7OI3g60HAT1dzreAf3TMZy0g_kvs1n3utb_zD9lysvcg9fdKhjZvJ-m_OWsbeHdJmq7pmmkHWzauQe8fN6IM",
+          "description": "Atención integrada de salud mental y jurídica en Caracas: Terapia Ocupacional, Psiquiatría y Asesoría Legal de Familia.",
+          "url": "https://tuweb.com/",
+          "telephone": "+58-XXX-XXXXXXX",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Ubicación Profesional Estratégica",
+            "addressLocality": "Caracas",
+            "addressRegion": "Distrito Capital",
+            "addressCountry": "VE"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "16:00"
+          }
+        }
+        </script>
+    </head>
+    <body>
 
-    <section class="ubicacion" id="ubicacion">
-        <div class="container ubicacion-grid">
-            <div class="ubicacion-info">
-                <h2>Dónde encontrarnos</h2>
-                <div class="info-items">
-                    <div class="info-block">
-                        <span class="material-symbols-outlined info-icon">location_on</span>
-                        <div>
-                            <p class="info-title">Dirección Genérica</p>
-                            <p class="info-text">Ubicación Profesional Estratégica, Caracas, Venezuela.</p>
-                        </div>
-                    </div>
-                    <div class="info-block">
-                        <span class="material-symbols-outlined info-icon">schedule</span>
-                        <div>
-                            <p class="info-title">Horario de Atención</p>
-                            <p class="info-text">Lunes a Viernes: 9:00 AM - 4:00 PM</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="map-wrapper">
-                <div id="real-map"></div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <div class="nav-logo">
-                    <span class="material-symbols-outlined icon-primary">clinical_notes</span>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#hero" class="nav-logo" aria-label="Centro Profesional Caracas - Inicio">
                     <span class="logo-text">Centro Profesional</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#servicios">Servicios</a>
+                    <a href="#quienes-somos">Quiénes Somos</a>
+                    <a href="#ubicacion">Ubicación</a>
+                    <button class="btn btn-secondary btn-sm">Agendar Cita</button>
                 </div>
-                <p class="brand-desc">Comprometidos con el bienestar integral de la familia caraqueña desde una perspectiva ética y profesional.</p>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación">
+                    <span class="logo-text">Menú</span>
+                </button>
             </div>
-            <div class="footer-links-group">
-                <h5>Especialidades</h5>
-                <ul>
-                    <li>Terapia Ocupacional</li>
-                    <li>Psiquiatría Adultos</li>
-                    <li>Asesoría Jurídica</li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>© 2026 Centro Profesional Caracas. Rendimiento puro sin frameworks.</p>
-        </div>
-    </footer>
+        </nav>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-    <script src="./app.js"></script>
-</body>
+        <header id="hero" class="hero">
+            <div class="hero-container">
+                <main class="hero-content">
+                    <div class="badge">
+                        <span>Excelencia en Caracas</span>
+                    </div>
+                    <h1 class="hero-title">Atención psicológica, psiquiátrica y legal para tu familia en Caracas</h1>
+                    <p class="hero-desc">Unimos bienestar emocional y seguridad jurídica bajo un mismo techo, ofreciendo un enfoque humano y profesional para los retos de tu vida familiar.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-secondary">Agendar cita ahora</button>
+                        <a href="#servicios" class="btn btn-outline" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Ver Servicios</a>
+                    </div>
+                </main>
+                <div class="hero-visual">
+                    <div class="visual-bg-blur"></div>
+                    <div class="visual-img-container">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeAQeqnBF0R21Tk_G1rKxAt-LzBi8K1Tn5EfeJV7QwUWtNiG2lh0sQ2EgnMPNHVyhRgaWq9kLgkPbcMQ5suqb-nMxs60JmppoRBAmUZObCohUxmgjQv8zDFaloMXifqeOp97UyivMe7MJZbEjAxErFkMLzNy-iK8ZwsNImnqYq3ZPVblDrLVlIIug7OI3g60HAT1dzreAf3TMZy0g_kvs1n3utb_zD9lysvcg9fdKhjZvJ-m_OWsbeHdJmq7pmmkHWzauQe8fN6IM" alt="Consultoría integrada de salud mental y jurídica familiar en Caracas" title="Atención Integral - Centro Profesional" loading="eager" />
+                    </div>
+                    <div class="floating-card">
+                        <div class="floating-card-content">
+                            <div>
+                                <p class="card-tag">Confidencialidad</p>
+                                <p class="card-subtag">Protocolo de seguridad total</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Secciones con data-css para carga asíncrona -->
+        <section class="services" id="servicios" data-css="./css/servicios.css">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Especialidades Médicas y Legales Integrales</h2>
+                    <p>Contamos con un equipo multidisciplinario listo para brindarte el apoyo que necesitas en las áreas más sensibles del bienestar humano.</p>
+                </header>
+                <div class="services-grid">
+                    <article class="card">
+                        <h3>Terapia Ocupacional</h3>
+                        <p>Potenciamos la autonomía y el desarrollo funcional en niños y adultos a través de intervenciones personalizadas en Caracas.</p>
+                        <div class="card-modalities">
+                            <span class="mod-badge">Presencial</span>
+                        </div>
+                        <ul class="card-list">
+                            <li>Estimulación sensorial</li>
+                            <li>Psicomotricidad</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Psiquiatría y Salud Mental</h3>
+                        <p>Diagnóstico y tratamiento médico especializado para trastornos emocionales y del comportamiento.</p>
+                        <div class="card-modalities">
+                            <span class="mod-badge">Presencial</span>
+                            <span class="mod-badge">Online</span>
+                        </div>
+                        <ul class="card-list">
+                            <li>Manejo farmacológico</li>
+                            <li>Salud mental preventiva</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h3>Asesoría Legal de Familia</h3>
+                        <p>Especialistas en derecho de familia, sucesiones, divorcios y protección legal integral con absoluta discreción.</p>
+                        <div class="card-modalities">
+                            <span class="mod-badge">Presencial</span>
+                            <span class="mod-badge">Online</span>
+                        </div>
+                        <ul class="card-list">
+                            <li>Divorcios y Custodias</li>
+                            <li>Redacción de contratos</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="quienes-somos" id="quienes-somos" data-css="./css/whoweare.css">
+            <div class="container">
+                <div class="quienes-somos-grid">
+                    <article class="quienes-somos-text">
+                        <span class="section-tag-small">Quiénes Somos</span>
+                        <h2>Comprometidos con tu bienestar integral</h2>
+                        <p>Somos un equipo de profesionales de la salud mental dedicados a ofrecer un espacio seguro, confidencial y estructurado para tu crecimiento personal.</p>
+                        <p>Nuestro enfoque combina la rigurosidad clínica con un trato humano y cercano, asegurando que cada proceso se desarrolle en un entorno de absoluta privacidad, confianza y excelencia profesional.</p>
+                    </article>
+                    <div class="quienes-somos-visual">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoNH_3w3LzhQbova-epuCPtdXqH-FvPPIvBnglIk1C-SpP9WnIvvwnV_UHcHZLIxpzqs9JsEP8KXWiAbfB3yxl4Tu8jM4mBecQL1gczPhblDSis8q00Va4dJRGmYtBExH3A0kYhu6tk5pgs8s0rXhBSFn2jqrPryoYbH3gfA73RfNai1voqkMvgKnaLEeErwrKc2LkosMAkjOG31Z7u7MZlJm-brOt-07m1KaIcqu5DqJkT_ZvLcyUPFHdCzXk-9Ckk7ZxwrL8GNg" alt="Equipo multidisciplinario del Centro Profesional Caracas en consulta" title="Nuestro Equipo Profesional" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ubicacion" id="ubicacion" data-css="./css/mapa.css">
+            <div class="container ubicacion-grid">
+                <div class="ubicacion-info">
+                    <h2>Dónde encontrarnos en Caracas</h2>
+                    <div class="info-items">
+                        <div class="info-block">
+                            <div>
+                                <p class="info-title">Dirección de la Consulta</p>
+                                <p class="info-text">Ubicación Profesional Estratégica, Caracas, Venezuela.</p>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <div>
+                                <p class="info-title">Horario de Atención</p>
+                                <p class="info-text">Lunes a Viernes: 9:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <div id="real-map" role="application" aria-label="Mapa interactivo de ubicación del centro"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer" data-css="./css/footer.css">
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <span class="logo-text">Centro Profesional</span>
+                    </div>
+                    <p class="brand-desc">Comprometidos con el bienestar integral de la familia caraqueña desde una perspectiva ética y profesional.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Especialidades</h5>
+                    <ul>
+                        <li>Terapia Ocupacional</li>
+                        <li>Psiquiatría Adultos</li>
+                        <li>Asesoría Jurídica</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Centro Profesional Caracas. Rendimiento puro sin frameworks.</p>
+            </div>
+        </footer>
+
+        <!-- ENLACE AL ARCHIVO JAVASCRIPT GLOBAL -->
+        <script src="./app.js"></script>
+    </body>
 </html>

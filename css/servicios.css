@@ -1,0 +1,112 @@
+/* Servicios */
+.services {
+    padding: 80px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: var(--on-surface-variant);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+@media (min-width: 768px) {
+    .services-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid var(--surface-container-highest);
+    box-shadow: 0px 10px 30px rgba(27,54,93,0.05);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-icon-container {
+    background-color: rgba(75, 123, 236, 0.1);
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    color: var(--secondary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card:hover .card-icon-container {
+    background-color: var(--secondary);
+    color: #ffffff;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--on-surface-variant);
+    margin-bottom: 16px; /* Se redujo de 24px a 16px para dar paso a las modalidades */
+}
+
+/* Contenedor de Modalidades dentro de la Tarjeta */
+.card-modalities {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.mod-badge {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background-color: var(--surface-container-low);
+    color: var(--on-surface-variant);
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--surface-container-highest);
+}
+
+.card-list {
+    list-style: none;
+    font-size: 14px;
+    margin-top: auto; /* Empuja la lista al fondo para emparejar visualmente las tarjetas */
+}
+
+.card-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.check-icon {
+    font-size: 18px;
+    color: var(--secondary);
+}

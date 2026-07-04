@@ -1,0 +1,60 @@
+/* Quiénes Somos */
+.quienes-somos {
+    padding: 80px 0;
+    background-color: var(--surface-container-low);
+}
+
+.quienes-somos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .quienes-somos-grid { 
+        grid-template-columns: 1fr 1fr; 
+    }
+}
+
+.section-tag-small {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.quienes-somos-text h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    line-height: 1.3;
+}
+
+.quienes-somos-text p {
+    color: var(--on-surface-variant);
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.quienes-somos-text p:last-child {
+    margin-bottom: 0;
+}
+
+.quienes-somos-visual {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    aspect-ratio: 16/9;
+    background-color: #ffffff;
+}
+
+.quienes-somos-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

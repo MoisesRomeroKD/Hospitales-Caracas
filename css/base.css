@@ -1,0 +1,57 @@
+/* Variables del Sistema de Diseño (Nativo) */
+:root {
+    --background: #faf9fd;
+    --primary: #002046;
+    --secondary: #4B7BEC;
+    --on-secondary: #ffffff;
+    --surface: #faf9fd;
+    --surface-container-low: #f4f3f7;
+    --surface-container-highest: #e3e2e6;
+    --on-surface-variant: #44474e;
+    --on-surface: #1a1b1e;
+    --outline: #74777f;
+    --outline-variant: #c4c6cf;
+    --primary-fixed: #d6e3ff;
+    --on-primary-fixed: #001b3d;
+    
+    --font-headline: 'Montserrat', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+/* Reset Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--on-surface);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Tipografías e Iconos Genéricos */
+h1, h2, h3, h4, h5 {
+    font-family: var(--font-headline);
+    color: var(--primary);
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+}
