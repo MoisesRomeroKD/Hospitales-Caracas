@@ -1,0 +1,36 @@
+/* Botones */
+.btn {
+    font-family: var(--font-headline);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 48px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-sm {
+    padding: 8px 24px;
+}
+
+.btn-secondary {
+    background-color: var(--secondary);
+    color: var(--on-secondary);
+    box-shadow: 0 4px 6px rgba(75, 123, 236, 0.2);
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(75, 123, 236, 0.3);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--outline-variant);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--surface-container-low);
+}
